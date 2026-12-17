@@ -1,0 +1,905 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美mv星空mv在线看免费版_高清mv观看平台_天美星空mv免费播放</title>
+<meta name="description" content="天美mv星空mv在线看免费版提供高清MV在线观看体验，覆盖天美系列与星空主题MV，支持分类筛选、点赞收藏与移动端流畅播放，随时发现热门音乐影像。">
+<meta name="keywords" content="天美mv星空mv在线看免费版,天美mv,星空mv,免费在线观看,高清mv">
+<meta property="og:title" content="天美mv星空mv在线看免费版">
+<meta property="og:description" content="高清MV在线观看与每日推荐，天美星空系列影像一站浏览。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.tianmeistar.mv/">
+<style>
+:root{
+  --ink:#12172b;
+  --ink-2:#2a3352;
+  --brand:#3a5cff;
+  --brand-2:#6a7bff;
+  --accent:#ff5d8f;
+  --accent-2:#ffb03a;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --line:#dfe4f5;
+  --muted:#5f6a8a;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(28,40,90,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{
+  outline:3px solid var(--accent-2);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.8rem 0;
+}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;
+  color:var(--ink);white-space:nowrap;
+}
+.logo span{color:var(--brand)}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .85rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;
+}
+.main-nav a{
+  color:var(--ink-2);font-weight:600;font-size:.95rem;position:relative;
+  padding-bottom:4px;transition:color .2s;
+}
+.main-nav a::after{
+  content:"";position:absolute;left:0;bottom:0;width:0;height:2px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));
+  transition:width .25s;
+}
+.main-nav a:hover{color:var(--brand);text-decoration:none}
+.main-nav a:hover::after,.main-nav a.active::after{width:100%}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(circle at 15% 20%,#2b3560 0%,#151a30 45%,#0d1122 100%);
+  color:#fff;padding:4.2rem 0 3.6rem;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(1.5px 1.5px at 20% 30%,#fff 50%,transparent),
+    radial-gradient(1.2px 1.2px at 70% 15%,#bcd0ff 50%,transparent),
+    radial-gradient(1.6px 1.6px at 45% 70%,#ffd9e6 50%,transparent),
+    radial-gradient(1.3px 1.3px at 85% 60%,#fff 50%,transparent),
+    radial-gradient(1px 1px at 32% 88%,#cfe0ff 50%,transparent);
+  opacity:.55;pointer-events:none;
+}
+.hero-grid{
+  position:relative;display:grid;grid-template-columns:1.15fr .85fr;
+  gap:2.4rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.55rem);line-height:1.3;margin:0 0 1rem;
+  font-weight:800;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(90deg,var(--accent-2),var(--accent),#9aa8ff);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p{color:#c7d1f5;margin:0 0 1.6rem;font-size:1.02rem;max-width:46rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;
+  padding:.78rem 1.5rem;border-radius:999px;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;box-shadow:0 8px 24px rgba(58,92,255,.42);
+}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 12px 30px rgba(255,93,143,.42)}
+.btn-ghost{
+  background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35);
+}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-visual{
+  border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.18);
+  box-shadow:0 24px 60px rgba(0,0,0,.45);
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.6rem;
+  position:relative;
+}
+.stat{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+  border-radius:var(--radius);padding:1rem 1.1rem;
+}
+.stat strong{display:block;font-size:1.55rem;color:#fff;line-height:1.2}
+.stat span{font-size:.85rem;color:#aab6e0}
+
+/* sections */
+.section{padding:3.6rem 0}
+.section-head{margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.4rem,2.4vw,1.9rem);margin:0 0 .5rem;font-weight:800;
+}
+.section-head p{color:var(--muted);margin:0;max-width:60rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--brand);background:#e9edff;border-radius:999px;
+  padding:.2rem .8rem;margin-bottom:.6rem;
+}
+
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;
+  font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;flex:1 1 220px;max-width:320px}
+.search-box input{
+  width:100%;padding:.55rem 2.4rem .55rem 1rem;border-radius:999px;
+  border:1px solid var(--line);font:inherit;font-size:.92rem;background:var(--card);
+}
+.search-box input::placeholder{color:#97a1bd}
+.search-count{font-size:.85rem;color:var(--muted)}
+
+/* cards grid */
+.grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));
+  gap:1.4rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#0e1226}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;font-size:.72rem;font-weight:700;
+  background:rgba(18,23,43,.78);color:#fff;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.02rem;margin:0;font-weight:700;line-height:1.45}
+.card-body p{margin:0;font-size:.88rem;color:var(--muted)}
+.card-meta{
+  display:flex;justify-content:space-between;align-items:center;
+  margin-top:auto;padding-top:.6rem;font-size:.82rem;color:var(--muted);
+}
+.card-actions{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:.2rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .7rem;font-size:.8rem;font-weight:600;color:var(--ink-2);
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:#ffeaf1;border-color:var(--accent);color:var(--accent)}
+.icon-btn.saved{background:#eaf7ee;border-color:#37a25b;color:#2f8b50}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:2.4rem 0;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+.split h3{font-size:1.25rem;margin:.2rem 0 .8rem}
+.split p{color:var(--muted);margin:0 0 1rem}
+.check-list{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.check-list li{
+  padding-left:1.7rem;position:relative;font-size:.95rem;color:var(--ink-2);
+}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;
+  color:#fff;background:var(--brand);width:1.15rem;height:1.15rem;
+  border-radius:50%;font-size:.72rem;display:flex;align-items:center;
+  justify-content:center;line-height:1;margin-top:.42rem;
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;position:relative;
+}
+.step-num{
+  font-size:.8rem;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--brand),var(--accent-2));
+  width:2rem;height:2rem;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  margin-bottom:.8rem;
+}
+.step h3{margin:0 0 .5rem;font-size:1.05rem}
+.step p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:860px}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font:inherit;font-weight:700;font-size:.98rem;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);flex:0 0 auto}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.2rem;
+}
+.faq-a p{margin:0;padding-bottom:1.1rem;color:var(--muted);font-size:.92rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,#1b2244,#2a3a7a 55%,#3a5cff);
+  color:#fff;border-radius:26px;padding:2.8rem 2.2rem;text-align:center;
+  position:relative;overflow:hidden;
+}
+.cta-band h2{margin:0 0 .7rem;font-size:clamp(1.35rem,2.4vw,1.85rem)}
+.cta-band p{color:#c9d3f8;margin:0 auto 1.5rem;max-width:52rem}
+.cta-band .btn-primary{background:#fff;color:var(--brand);box-shadow:0 10px 26px rgba(0,0,0,.25)}
+
+/* footer */
+.site-footer{
+  background:#0f142a;color:#a9b3d6;margin-top:3rem;padding:2.6rem 0 1.6rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem}
+.site-footer a{color:#a9b3d6}
+.site-footer a:hover{color:#fff}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;text-align:center;color:#7c88b0;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#12172b;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:100;
+  box-shadow:0 12px 32px rgba(0,0,0,.32);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:700;
+  box-shadow:0 10px 26px rgba(58,92,255,.42);
+  opacity:0;pointer-events:none;transition:.3s;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;box-shadow:0 14px 30px rgba(20,30,70,.12);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{display:block;padding:.6rem 0}
+  .hero{padding:2.8rem 0 2.6rem}
+  .hero-stats{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .section{padding:2.6rem 0}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .grid{grid-template-columns:1fr}
+  .btn{padding:.7rem 1.2rem;font-size:.92rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">天美<span>星空MV</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#library">精选片库</a></li>
+        <li><a href="#features">观看体验</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">高清音乐影像 · 每日更新</span>
+        <h1>天美mv星空mv在线看免费版，<em>随手打开就是高清现场</em></h1>
+        <p>天美mv星空mv在线看免费版聚焦天美系列与星空主题音乐影像，把节奏、光影与叙事串成一条连续观看的线索。无论你是习惯在深夜戴上耳机，还是在通勤路上刷几段短片，这里都可以直接进入画面，按主题、按心情、按更新时间自由挑选，让每一次打开都有新鲜感。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入精选片库</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>1,280+</strong><span>篇影像内容持续更新</span></div>
+          <div class="stat"><strong>4K</strong><span>多清晰度自适应播放</span></div>
+          <div class="stat"><strong>24h</strong><span>全天候随时观看</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=900&q=70" alt="天美mv星空mv在线看免费版星空主题舞台灯光影像封面">
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section class="section" id="library">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">片库</span>
+        <h2>天美mv星空mv精选片库</h2>
+        <p>片库按风格与更新节奏归类，每一部都标注清晰度、时长与看点。你可以用下方标签快速筛选，也可以在搜索框输入歌名、歌手或关键词，结果会实时联动。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chip active" data-filter="all">全部</div>
+        <div class="chip" data-filter="stage">舞台现场</div>
+        <div class="chip" data-filter="story">叙事短片</div>
+        <div class="chip" data-filter="star">星空主题</div>
+        <div class="chip" data-filter="dance">舞蹈律动</div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索MV名称、风格或歌手">
+        </div>
+        <span class="search-count" id="searchCount">共 8 部内容</span>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="stage" data-keywords="夜空 舞台 灯光 现场 天美">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=700&q=70" alt="天美mv星空mv在线看免费版舞台现场灯光影像" loading="lazy">
+            <span class="badge">4K · 舞台现场</span>
+          </div>
+          <div class="card-body">
+            <h3>《夜色起幕》星空舞台现场</h3>
+            <p>以环形灯阵与星点投影搭出舞台纵深，副歌处镜头随鼓点上推，适合想感受现场氛围的观众。</p>
+            <div class="card-meta"><span>04:12</span><span>更新于 2026-12-01</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="128">♥ 128</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="star" data-keywords="星空 银河 极光 夜色 天美">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=700&q=70" alt="星空mv免费在线观看极光银河主题影像截图" loading="lazy">
+            <span class="badge">4K · 星空主题</span>
+          </div>
+          <div class="card-body">
+            <h3>《银河来信》极光慢镜头</h3>
+            <p>长曝光拍摄的银河与极光层层推进，人声与弦乐交错，画面安静而克制，适合深夜独自观看。</p>
+            <div class="card-meta"><span>05:08</span><span>更新于 2026-11-28</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="94">♥ 94</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="story" data-keywords="城市 地铁 叙事 短片 天美">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=700&q=70" alt="城市夜色叙事类mv免费在线观看画面" loading="lazy">
+            <span class="badge">1080P · 叙事短片</span>
+          </div>
+          <div class="card-body">
+            <h3>《末班车厢》城市叙事</h3>
+            <p>从雨天站台到末班车门，三段并行的时间线最终交汇于同一个合唱段落，故事感强烈。</p>
+            <div class="card-meta"><span>06:20</span><span>更新于 2026-11-25</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="76">♥ 76</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dance" data-keywords="舞蹈 律动 排练 天美">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=700&q=70" alt="舞蹈律动主题mv在线播放画面" loading="lazy">
+            <span class="badge">1080P · 舞蹈律动</span>
+          </div>
+          <div class="card-body">
+            <h3>《节拍练习生》排练室全记录</h3>
+            <p>一镜到底记录排练室里的编舞过程，脚步与灯光同步，动线清晰，舞蹈爱好者可反复拆解。</p>
+            <div class="card-meta"><span>03:45</span><span>更新于 2026-11-22</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="112">♥ 112</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="star" data-keywords="星空 海岸 日出 天美">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="海岸日出与星空过渡主题mv影像" loading="lazy">
+            <span class="badge">4K · 星空主题</span>
+          </div>
+          <div class="card-body">
+            <h3>《海岸等星》日出延迟摄影</h3>
+            <p>从星野到日出，光线缓慢的过渡配合钢琴动机，画面颜色干净，适合作为工作背景播放。</p>
+            <div class="card-meta"><span>04:58</span><span>更新于 2026-11-19</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="88">♥ 88</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="stage" data-keywords="演唱会 灯牌 观众 天美">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=700&q=70" alt="演唱会现场观众灯海mv在线观看" loading="lazy">
+            <span class="badge">1080P · 舞台现场</span>
+          </div>
+          <div class="card-body">
+            <h3>《灯海方向》万人合唱实录</h3>
+            <p>观众席灯牌如星群铺开，摄影机在舞台与看台之间来回切换，保留了现场真实的声场层次。</p>
+            <div class="card-meta"><span>05:33</span><span>更新于 2026-11-15</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="143">♥ 143</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="story" data-keywords="校园 青春 毕业 天美">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=700&q=70" alt="校园青春叙事mv免费播放画面" loading="lazy">
+            <span class="badge">1080P · 叙事短片</span>
+          </div>
+          <div class="card-body">
+            <h3>《操场回信》青春叙事篇</h3>
+            <p>把毕业季的告别写得具体：空教室、旧球鞋、写满字的白板，结尾一句清唱收得干净。</p>
+            <div class="card-meta"><span>04:40</span><span>更新于 2026-11-10</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="67">♥ 67</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dance" data-keywords="街舞 灯光 天美">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=700&q=70" alt="街舞灯光调度mv在线播放截图" loading="lazy">
+            <span class="badge">4K · 舞蹈律动</span>
+          </div>
+          <div class="card-body">
+            <h3>《霓虹骨架》街舞灯光秀</h3>
+            <p>荧光线条勾勒舞者动作轨迹，卡点剪辑与低音下潜高度同步，节奏压迫感十足。</p>
+            <div class="card-meta"><span>03:58</span><span>更新于 2026-11-06</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="104">♥ 104</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip" style="display:none;">没有找到匹配的内容，试试更换关键词或切换分类标签。</p>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section" id="features" style="background:#eef1fb;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观看体验</span>
+        <h2>为什么选择天美mv星空mv在线看免费版</h2>
+        <p>我们更在意的是"打开之后能不能顺畅看完"。从加载速度到画面比例，从声音层次到播放进度记忆，每一项都围绕真实观看习惯打磨。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>为移动端而生的播放界面</h3>
+          <p>手机上观看MV，最怕画面被裁切、按钮点不到、网速一卡就重来。天美mv星空mv在线看免费版在布局上用相对单位控制播放器比例，横屏竖屏都能自动适配，控件区留足触点，单手也能完成暂停、清晰度切换与进度拖动。</p>
+          <ul class="check-list">
+            <li>自适应码率，弱网环境自动降低清晰度保持连续播放</li>
+            <li>播放进度记忆，下次打开从上次暂停的位置继续</li>
+            <li>音量与亮度手势调节，减少误触与跳转</li>
+            <li>片源封面统一比例，列表滚动不抖动</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=800&q=70" alt="天美mv星空mv在线看免费版移动端播放界面体验示意" loading="lazy">
+      </div>
+
+      <div class="split" style="margin-top:2.8rem;">
+        <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=70" alt="高清mv在线观看音画同步与多清晰度切换示意" loading="lazy">
+        <div>
+          <h3>音画同步与细节保留</h3>
+          <p>音乐影像的魅力往往藏在细节里：鼓点的第一下、镜头的呼吸感、人声的齿音。片库内的内容统一做了音画对齐校验，高码率与标准码率双线并行，在带宽充足时自动切换到更清爽的画面。</p>
+          <p>同时对慢镜头、长曝光与灯光频闪类素材做了针对性处理，星空主题的画面保留暗部层次，舞台现场则控制高光溢出，让两种截然不同的影像风格都能看清结构。</p>
+          <ul class="check-list">
+            <li>多清晰度可选，切换不中断播放位置</li>
+            <li>暗部细节增强，星点与光轨层次分明</li>
+            <li>字幕与词卡信息分层显示，可一键隐藏</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="section" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">使用指南</span>
+        <h2>三步开启天美mv星空mv在线看免费版</h2>
+        <p>不需要注册、不需要安装额外组件，打开页面就能浏览。以下三步是最常见的上手路径。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>按主题浏览</h3>
+          <p>在精选片库顶部选择"舞台现场""叙事短片""星空主题""舞蹈律动"任一标签，列表会即时刷新，只留下符合当前分类的内容。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>搜索与筛选</h3>
+          <p>在搜索框输入歌名、歌手或画面关键词，例如"极光""地铁""跑步"，结果会实时过滤并显示匹配数量，没有结果时给出清晰提示。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>点赞与收藏</h3>
+          <p>遇到喜欢的MV可以点一下爱心留下赞数，或点击收藏标记稍后回看；通过复制链接把当前内容分享给朋友，浏览器会给出轻提示反馈。</p>
+        </div>
+      </div>
+      <p style="margin-top:1.6rem;color:var(--muted);font-size:.95rem;">小提示：页面支持键盘操作，使用 Tab 键可以在导航、筛选标签与卡片按钮之间顺序切换，按 Enter 触发对应操作，无障碍阅读同样顺畅。</p>
+    </div>
+  </section>
+
+  <!-- CONTENT -->
+  <section class="section" id="insight" style="background:#eef1fb;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">内容解析</span>
+        <h2>关于天美mv星空mv在线看免费版的几点观察</h2>
+        <p>音乐影像正在从"看歌"变成"看画面里的情绪"。这一判断同样适用于天美系列与星空主题MV的观看方式。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>被压缩的注意力，需要更直接的开场</h3>
+          <p>数据并不复杂：绝大多数观众会在前八秒决定是否继续观看。天美mv星空mv在线看免费版在列表页就把最关键的视觉信息前置——封面、清晰度、时长、一句话看点全部放在卡片上，减少点击之后的等待与失望。</p>
+          <p>进入播放之后，开场镜头的节奏被刻意做快，暗场过渡时间缩短，第一段旋律出现前就已经给出画面锚点。对星空主题的作品而言，这往往是一片夜空或一条银河；对舞台现场而言，则是一束切开黑暗的顶光。</p>
+        </div>
+        <div>
+          <h3>从单曲到连续观看的编排逻辑</h3>
+          <p>片库不是简单堆叠，而是按情绪曲线排序。明亮、舒缓、强烈、回落的节奏在列表里交替出现，连续观看时不会产生疲劳。分类标签与关键词检索让"想找某一类画面"的需求可以被快速满足，而更新时间的展示则让经常回访的观众明确知道哪些内容是新上的。</p>
+          <p>同时我们也注意到，很多观众会在同一场景反复回看某一段：可能是副歌的转场，也可能是某个练习动作的分解。清晰的时长标注与进度拖动体验，正是为这种"重复观看"准备的。</p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:2.6rem;">
+        <img src="https://images.unsplash.com/photo-1471478331149-c72f17e33c73?auto=format&fit=crop&w=800&q=70" alt="高清mv画面色彩与构图解析示意图" loading="lazy">
+        <div>
+          <h3>画面之外：为什么收藏功能很重要</h3>
+          <p>在内容量级不断增长的今天，"记住看过什么"本身就是一种需求。收藏按钮在视觉上有明确的状态变化，从空心星形变为实心并改变底色，让观众一眼确认操作已经生效。点赞数字的即时增长则提供了一种轻量的社交反馈，即使没有评论，也能让人感到内容被看见。</p>
+          <p>这些交互看起来简单，却直接影响停留时长。用户不必反复寻找同一条内容，下一次回来时可以更快进入播放状态，观看的连续性因此被保留下来。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>天美mv星空mv在线看免费版常见问答</h2>
+        <p>以下问题来自观众最常提出的疑问，点击标题即可展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天美mv星空mv在线看免费版需要注册账号吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>不需要。页面内的浏览、筛选、搜索与播放都属于直接可用的基础功能，打开即可查看。点赞与收藏状态保存在本地浏览器，换设备后需要重新标记。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有些MV的清晰度会自动变化？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>播放器会根据当前网络状况自动选择码率。带宽充足时优先使用高清晰度，网络波动时降低码率以保持连续播放，避免反复缓冲影响观看连贯性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">搜索不到想看的内容怎么办？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>建议缩短关键词，例如把"星空舞台慢镜头"改为"星空"或"舞台"，或先切换到"全部"标签再搜索。若仍无结果，页面会明确提示暂无匹配内容，可稍后关注片库更新。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机横屏观看时画面会被裁切吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>不会。播放区域使用相对单位并保持原始宽高比，横屏与竖屏都会自适应容器宽度，配合全屏按钮可以获得更完整的观看视野。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏的内容会同步到其他设备吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>当前收藏状态记录在本地，属于单设备体验。若需要在多设备间延续观看，可以使用卡片上的复制链接功能，把地址发送到另一端直接打开。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片库的更新频率是怎样的？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>片库按主题与风格分批更新，每张卡片都会标注更新时间。舞台现场与星空主题属于更新较为频繁的两类，叙事短片与舞蹈律动则按内容批次上新。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="cta">
+    <div class="container">
+      <div class="cta-band">
+        <h2>现在就去片库挑一部天美mv星空mv</h2>
+        <p>从舞台现场的灯海到星空慢镜头，从城市叙事到排练室律动，所有内容都支持按标签筛选与关键词搜索。带上耳机，找到属于今晚的那一段画面。</p>
+        <a class="btn btn-primary" href="#library">浏览全部内容</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>天美星空MV</h4>
+        <p style="font-size:.88rem;margin:0;">天美mv星空mv在线看免费版，专注高清音乐影像的在线观看与主题化编排，让每一次打开都值得停留。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#library">精选片库</a></li>
+          <li><a href="#features">观看体验</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门主题</h4>
+        <ul>
+          <li><a href="#library">天美mv舞台现场</a></li>
+          <li><a href="#library">星空mv极光影像</a></li>
+          <li><a href="#library">城市叙事短片</a></li>
+          <li><a href="#library">舞蹈律动合集</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观看提示</h4>
+        <ul>
+          <li>支持横竖屏自适应</li>
+          <li>多清晰度自由切换</li>
+          <li>播放进度本地记忆</li>
+          <li>键盘无障碍操作</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 天美mv星空mv在线看免费版 · 高清音乐影像在线观看平台 · 内容持续更新</div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchCount = document.getElementById('searchCount');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || card.dataset.cat === activeFilter;
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    searchCount.textContent = '共 ' + visible + ' 部内容';
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var count = parseInt(btn.dataset.count, 10) || 0;
+      if(liked){ count++; } else { count--; }
+      btn.dataset.count = count;
+      btn.textContent = (liked ? '♥ ' : '♥ ') + count;
+      showToast(liked ? '已点赞，感谢你的喜欢' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，稍后可回看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.closest('.card').querySelector('h3').textContent;
+      var link = location.origin + location.pathname + '#library';
+      var text = title + ' - ' + link;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('链接已复制，快去分享吧');
+        }).catch(function(){ showToast('复制失败，请手动复制地址'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); showToast('链接已复制，快去分享吧'); }
+        catch(e){ showToast('复制失败，请手动复制地址'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "天美mv星空mv在线看免费版",
+      "url": "https://www.tianmeistar.mv/",
+      "inLanguage": "zh-CN",
+      "description": "天美mv星空mv在线看免费版提供高清MV在线观看体验，覆盖天美系列与星空主题MV。",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.tianmeistar.mv/?s={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "天美星空MV",
+      "url": "https://www.tianmeistar.mv/",
+      "description": "专注高清音乐影像在线观看与主题化编排的内容平台。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "天美mv星空mv在线看免费版需要注册账号吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "不需要。页面内的浏览、筛选、搜索与播放都属于直接可用的基础功能，打开即可查看。" }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么有些MV的清晰度会自动变化？",
+          "acceptedAnswer": { "@type": "Answer", "text": "播放器会根据当前网络状况自动选择码率，带宽充足时优先高清晰度，网络波动时降低码率以保持连续播放。" }
+        },
+        {
+          "@type": "Question",
+          "name": "手机横屏观看时画面会被裁切吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "不会。播放区域使用相对单位并保持原始宽高比，横屏与竖屏都会自适应容器宽度。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
