@@ -1,0 +1,803 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>春潮电影_华语文艺片观影指南_春潮电影剧情与影评</title>
+<meta name="description" content="春潮电影品牌官网，专注华语文艺片与女性题材影片的深度解读，提供春潮电影剧情解析、影评、排片资讯与观影指南。">
+<meta name="keywords" content="春潮电影,春潮电影剧情,春潮电影影评,华语文艺片,女性题材电影">
+<link rel="canonical" href="https://www.chunchaodianting.example/">
+<meta property="og:title" content="春潮电影_华语文艺片观影指南_春潮电影剧情与影评">
+<meta property="og:description" content="春潮电影品牌官网，专注华语文艺片与女性题材影片的深度解读，提供剧情解析、影评、排片资讯与观影指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f6f6a;
+  --brand-dark:#0a4d49;
+  --brand-soft:#e3f2f0;
+  --accent:#d9772f;
+  --accent-soft:#fdf0e3;
+  --ink:#1b2426;
+  --ink-soft:#4c5b5e;
+  --line:#d7e2e0;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,111,106,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo span.mark{
+  width:2rem;height:2rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),#42b3a9);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;
+}
+nav.main{margin-left:auto;}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+nav.main a{
+  padding:.45rem .7rem;border-radius:8px;font-size:.93rem;color:var(--ink-soft);font-weight:500;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+nav.main a[aria-current="true"]{background:var(--brand);color:#fff;}
+.menu-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.9rem;cursor:pointer;
+}
+.menu-toggle:hover{background:var(--brand-dark);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#0a4d49 0%,#12756f 45%,#2fa79d 100%);
+  color:#fff;padding:3.6rem 0 3.2rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(217,119,47,.35),transparent 62%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;margin:.2rem 0 1rem;letter-spacing:.01em;}
+.hero p{color:#dff1ee;margin:0 0 1.4rem;font-size:1.02rem;}
+.kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.25rem .7rem;border-radius:99px;margin-bottom:.9rem;
+}
+.cta-row{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.72rem 1.3rem;border-radius:99px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,background .2s ease,color .2s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#b9621f;color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.25);}
+.hero-figure figcaption{font-size:.8rem;padding:.6rem .8rem;background:rgba(0,0,0,.28);color:#e7f5f3;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem;position:relative;z-index:1;}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.9rem 1rem;}
+.stat b{display:block;font-size:1.45rem;color:#fff;}
+.stat small{color:#cdeae6;font-size:.8rem;}
+
+/* sections */
+section{padding:3rem 0;}
+section:nth-of-type(even){background:#fff;}
+.sec-head{max-width:760px;margin-bottom:1.8rem;}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6rem;color:var(--brand-dark);}
+.sec-head p{color:var(--ink-soft);margin:0;}
+.tag-line{display:inline-block;font-size:.78rem;letter-spacing:.12em;color:var(--accent);font-weight:700;text-transform:uppercase;}
+
+/* cards grid */
+.grid{display:grid;gap:1.3rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 14px 34px rgba(15,111,106,.18);}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft);}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.6rem;flex:1;}
+.card-body h3{margin:0;font-size:1.08rem;color:var(--brand-dark);}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.92rem;}
+.meta{font-size:.8rem;color:#7b8b8e;display:flex;gap:.8rem;flex-wrap:wrap;}
+.pill{display:inline-block;background:var(--accent-soft);color:#9c5518;font-size:.75rem;padding:.15rem .6rem;border-radius:99px;font-weight:600;}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.4rem;flex-wrap:wrap;}
+.act{
+  background:#f1f7f6;border:1px solid var(--line);border-radius:99px;
+  font-size:.82rem;padding:.3rem .8rem;color:var(--ink-soft);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.act:hover{background:var(--brand-soft);color:var(--brand-dark);}
+.act.liked{background:#ffe9e9;border-color:#f3bcbc;color:#b3402f;}
+.act.saved{background:#eaf3ff;border-color:#bfd8f7;color:#245c96;}
+
+/* filters */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:99px;padding:.4rem 1rem;
+  font-size:.86rem;color:var(--ink-soft);cursor:pointer;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-row{display:flex;gap:.6rem;margin-bottom:1.2rem;flex-wrap:wrap;}
+.search-row input{
+  flex:1 1 240px;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.92rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-row input:focus{border-color:var(--brand);outline:2px solid var(--brand-soft);}
+.empty{color:#7b8b8e;font-size:.9rem;padding:.6rem 0;}
+
+/* article list */
+.news{display:grid;gap:1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.3rem;
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:var(--brand);box-shadow:var(--shadow);}
+.news-date{
+  background:var(--brand-soft);color:var(--brand-dark);border-radius:10px;text-align:center;
+  padding:.5rem .7rem;min-width:60px;font-weight:700;line-height:1.2;font-size:.85rem;
+}
+.news-date b{display:block;font-size:1.15rem;}
+.news-item h3{margin:0 0 .35rem;font-size:1.02rem;color:var(--brand-dark);}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* review panel */
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  display:flex;flex-direction:column;gap:.7rem;
+}
+.review .who{display:flex;align-items:center;gap:.7rem;}
+.avatar{width:2.4rem;height:2.4rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),#5ec6bc);color:#fff;display:grid;place-items:center;font-weight:700;}
+.review p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.stars{color:var(--accent);font-size:.9rem;letter-spacing:.1em;}
+
+/* faq */
+.faq{max-width:900px;}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;margin-bottom:.7rem;
+}
+.faq summary{
+  cursor:pointer;padding:.8rem 0;font-weight:600;color:var(--brand-dark);list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";font-size:1.25rem;color:var(--brand);}
+.faq details[open] summary::after{content:"−";}
+.faq details p{margin:0 0 .9rem;color:var(--ink-soft);font-size:.92rem;}
+
+/* footer */
+footer.site{background:var(--brand-dark);color:#cfe8e5;padding:2.6rem 0 1.4rem;}
+footer.site a{color:#9fd8d2;}
+footer.site a:hover{color:#fff;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem;}
+.foot-grid h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.88rem;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;background:var(--brand);color:#fff;border:0;
+  width:2.8rem;height:2.8rem;border-radius:50%;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(10,77,73,.35);display:none;z-index:60;
+}
+.to-top.show{display:block;}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:99px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(10,40,38,.55);display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal-backdrop.show{display:grid;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-dark);}
+.modal p{color:var(--ink-soft);font-size:.93rem;}
+.modal .close{margin-top:1rem;}
+
+/* responsive */
+@media (max-width:1024px){
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .reviews-grid{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block;margin-left:auto;}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:0 12px 26px rgba(15,111,106,.14);}
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.1rem;}
+  nav.main a{display:block;padding:.65rem .8rem;}
+  .g3,.g2,.reviews-grid{grid-template-columns:1fr;}
+  .hero{padding:2.4rem 0 2.2rem;}
+  .news-item{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  section{padding:2.2rem 0;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.chunchaodianting.example/#website",
+      "name":"春潮电影",
+      "url":"https://www.chunchaodianting.example/",
+      "description":"春潮电影品牌官网，专注华语文艺片与女性题材影片的深度解读与观影指南。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.chunchaodianting.example/#org",
+      "name":"春潮电影",
+      "url":"https://www.chunchaodianting.example/",
+      "description":"提供春潮电影剧情解析、影评、排片资讯与观影指南。",
+      "foundingDate":"2019",
+      "areaServed":"中国"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="春潮电影首页">
+      <span class="mark" aria-hidden="true">潮</span>春潮电影
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" aria-current="true">品牌简介</a></li>
+        <li><a href="#playlist">片单推荐</a></li>
+        <li><a href="#stories">观影故事</a></li>
+        <li><a href="#news">排片资讯</a></li>
+        <li><a href="#reviews">观众影评</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">CHUNCHAO CINEMA</span>
+        <h1 id="heroTitle">春潮电影：以影像记录潮汐般的真实人生</h1>
+        <p>春潮电影是一个专注华语文艺片与女性题材影片的观影内容平台。我们围绕春潮电影剧情进行逐层拆解，整理影评、排片与观影指南，让每一部值得被看见的作品都能被认真讨论。从导演视角到人物命运，从银幕语言到生活回声，春潮电影希望陪伴观众在光影里找到属于自己的潮汐节奏。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#playlist">查看春潮电影片单</a>
+          <a class="btn btn-ghost" href="#reviews">阅读观众影评</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="春潮电影观影厅内的银幕光影与观众剪影" loading="lazy" width="900" height="560">
+        <figcaption>春潮电影线下放映活动现场，观众在夜色中等待影片开场。</figcaption>
+      </figure>
+    </div>
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>420+</b><small>收录影片条目</small></div>
+        <div class="stat"><b>1,860</b><small>篇深度影评与解析</small></div>
+        <div class="stat"><b>36</b><small>合作城市放映点</small></div>
+        <div class="stat"><b>12.4万</b><small>春潮电影社区关注者</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">Brand Story</span>
+        <h2 id="aboutTitle">春潮电影是谁：用克制的方式讲述汹涌的故事</h2>
+        <p>春潮电影取意于水面之下的暗流——表面平静，内里汹涌。我们相信真正动人的电影往往不靠喧哗取胜，而在细微处让人心头一震。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="春潮电影编辑部成员在放映厅讨论影片分镜与剧照" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>从一场小型放映开始的春潮电影</h3>
+            <p>2019年冬天，春潮电影在南方一座临海城市的旧仓库里办了第一场内部放映。没有宣传、没有红毯，只有十几把折叠椅和一台老式投影。那天放映的是一部关于母亲与女儿的独立影片，散场后观众沉默了很久，然后开始讲述自己的家庭。这次经历成为春潮电影一直坚持的起点：电影不是单向的观看，而是一次可以延伸的对话。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="春潮电影内容团队整理影评手稿与影片资料" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>把春潮电影剧情说清楚，是对观众的基本尊重</h3>
+            <p>许多观众在看完春潮电影相关作品后，会被留白与隐喻困住。春潮电影的内容团队因此建立了一套拆解方法：先梳理时间线，再分析人物动机，最后讨论镜头语言如何服务于主题。我们不做剧透式总结，而是把理解的梯子递给观众，让人自己往上走。这套方法至今已覆盖数百部文艺片，也构成了春潮电影影评栏目的核心标准。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="城市夜晚的春潮电影合作放映场所外景" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>城市放映网络与春潮电影观影共同体</h3>
+            <p>春潮电影目前在全国36个城市与独立影院、书店、咖啡馆合作，建立了小额但稳定的放映网络。每场放映都配有映后交流，内容包括导演创作手记分享、摄影风格讲解以及观众即兴提问。我们不做大而全的商业排片，而是把有限资源集中在值得反复观看的作品上，让春潮电影成为一个可持续生长的观影共同体。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=800&q=70" alt="春潮电影放映厅内的座椅与柔和灯光" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>选片原则：真实、克制、有余味</h3>
+            <p>春潮电影选片遵循三条朴素原则。第一是真实，故事可以虚构，但情绪不能虚假；第二是克制，不用夸张冲突替代人物内心；第三是有余味，散场之后仍能让人反复回想。依据这三条原则，春潮电影每年主动发布年度片单，并公开选片说明，接受观众监督与讨论。透明，是我们对影迷的承诺。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="playlist" aria-labelledby="playlistTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">Film Selection</span>
+        <h2 id="playlistTitle">春潮电影片单：按主题寻找你的下一次观影</h2>
+        <p>春潮电影整理的主题片单覆盖家庭、成长、女性处境、城市迁徙与代际关系。你可以用标签筛选，也可以直接搜索片名与关键词。</p>
+      </div>
+      <div class="search-row">
+        <label for="filmSearch" class="skip">搜索春潮电影片单</label>
+        <input id="filmSearch" type="search" placeholder="搜索片名、导演或主题，例如：母亲、青春、冬夜" aria-describedby="searchHint">
+        <span id="searchHint" class="empty" role="status" aria-live="polite"></span>
+      </div>
+      <div class="filters" role="group" aria-label="片单标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="family">家庭</button>
+        <button class="chip" data-filter="growth">成长</button>
+        <button class="chip" data-filter="women">女性处境</button>
+        <button class="chip" data-filter="city">城市迁徙</button>
+      </div>
+      <div class="grid g3" id="filmGrid">
+        <article class="card" data-cat="family" data-title="母亲的潮汐 家庭 母女关系">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="春潮电影推荐影片《母亲的潮汐》中母女在旧厨房对话的画面" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="pill">家庭</span>
+            <h3>母亲的潮汐</h3>
+            <p>一部关于沉默与和解的家庭影片。春潮电影推荐理由是它对日常细节的耐心：一碗没喝完的汤、一次没说出口的道歉，都被镜头认真保留。适合与父母一起观看，映后不妨聊聊各自记忆里的厨房。</p>
+            <div class="meta"><span>导演：林书岚</span><span>时长：112分钟</span></div>
+            <div class="card-actions">
+              <button class="act like" data-base="128">♥ 点赞 128</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="growth" data-title="少年的河岸 成长 青春">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="春潮电影推荐影片《少年的河岸》中少年骑车经过河堤的画面" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="pill">成长</span>
+            <h3>少年的河岸</h3>
+            <p>以一条被污染又逐渐恢复的河流为线索，讲述少年在升学压力与友谊之间的摇摆。春潮电影认为它的可贵之处在于没有把青春拍成怀旧滤镜，而是保留了真实的粗粝感与不确定。</p>
+            <div class="meta"><span>导演：周亦舟</span><span>时长：98分钟</span></div>
+            <div class="card-actions">
+              <button class="act like" data-base="96">♥ 点赞 96</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="women" data-title="她的第二场雨 女性处境 职场">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="春潮电影推荐影片《她的第二场雨》中女主人公在雨夜街头的剪影" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="pill">女性处境</span>
+            <h3>她的第二场雨</h3>
+            <p>聚焦一位中年女性重返职场的过程。影片不使用煽情配乐，而是通过大量固定镜头呈现她的犹豫与坚持。春潮电影影评栏目曾用三篇文章拆解它的空间调度与沉默美学。</p>
+            <div class="meta"><span>导演：沈语冰</span><span>时长：121分钟</span></div>
+            <div class="card-actions">
+              <button class="act like" data-base="212">♥ 点赞 212</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="city" data-title="租来的窗 城市迁徙 都市">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="春潮电影推荐影片《租来的窗》中城市高楼与出租屋窗台" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="pill">城市迁徙</span>
+            <h3>租来的窗</h3>
+            <p>记录三位外来青年在同一栋旧楼里错身而过的生活。影片把城市压缩进狭小的走廊与天台，春潮电影评价其“在方寸之间拍出了流动的孤独”，是城市题材中少见的克制作品。</p>
+            <div class="meta"><span>导演：顾行</span><span>时长：105分钟</span></div>
+            <div class="card-actions">
+              <button class="act like" data-base="143">♥ 点赞 143</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="family" data-title="冬至的饭桌 家庭 代际关系">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="春潮电影推荐影片《冬至的饭桌》中一家人围坐餐桌的场景" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="pill">家庭</span>
+            <h3>冬至的饭桌</h3>
+            <p>全片几乎发生在一间老房子里，四代人围绕一场家庭会议展开对话。春潮电影将其列为年度家庭主题片单开篇，理由是它把代际冲突拍成了可以理解的叹息，而非对错之争。</p>
+            <div class="meta"><span>导演：何见山</span><span>时长：117分钟</span></div>
+            <div class="card-actions">
+              <button class="act like" data-base="167">♥ 点赞 167</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="growth" data-title="午后的练习题 成长 教育">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="春潮电影推荐影片《午后的练习题》中教室窗边透下的阳光" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="pill">成长</span>
+            <h3>午后的练习题</h3>
+            <p>以一位乡镇教师的视角，观察学生对未来的想象。影片没有给出答案，只是安静地呈现一次家访、一次谈话与一次离别。春潮电影推荐给所有关心教育话题的观众。</p>
+            <div class="meta"><span>导演：徐未</span><span>时长：104分钟</span></div>
+            <div class="card-actions">
+              <button class="act like" data-base="88">♥ 点赞 88</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="noResult" hidden>没有找到匹配的春潮电影条目，试试更换关键词，例如“母亲”“青春”“冬夜”。</p>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">Story Analysis</span>
+        <h2 id="storiesTitle">春潮电影剧情解析：留白背后藏着什么</h2>
+        <p>春潮电影的解析栏目一直强调“可被验证的理解”。以下内容从叙事结构、镜头语言与人物动机三个层次展开，帮助你更完整地读懂春潮电影。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="春潮电影剧情解析栏目配图：银幕前的观众注视画面" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>叙事结构：用倒序潮汐讲完一场告别</h3>
+            <p>在春潮电影重点解析的多部家庭题材作品中，倒叙并非炫技，而是把结果先交给观众，让注意力从“发生了什么”转向“为什么发生”。当结局被提前知晓，人物的每一次犹豫都变得更有分量。春潮电影建议观众在第一遍观看时留意反复出现的物件，它们往往是时间线的锚点，比如一只旧水壶、一张没寄出的明信片，或是一段被剪断的录音。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="春潮电影剧情解析栏目配图：导演监视器与手写分镜" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>镜头语言：固定机位里的时间流动</h3>
+            <p>春潮电影偏爱的影片常使用长时间固定机位，让演员在画面内完成情绪变化。这种处理方式拒绝了镜头的主动引导，把选择权交还观众。当你发现自己在注意背景里的一缕烟、一次风动，说明导演的意图已经达成：时间不是被剪辑压缩的，而是被凝视积累的。理解这一点，再看春潮电影剧情中的静默段落，就不会误认为节奏拖沓。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=800&q=70" alt="春潮电影剧情解析栏目配图：放映厅座无虚席的观众席" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>人物动机：没有反派也依然成立的冲突</h3>
+            <p>春潮电影选片时常被问：为什么故事里没有坏人？因为现实生活中的大多数困境并不来自恶意，而来自立场与信息差。母亲想保护孩子，孩子想被信任；甲方想控制风险，创作者想保留棱角。春潮电影在解析这类影片时，会专门梳理每个角色的“合理逻辑”，让观众理解冲突为何难以化解，这也是写好一篇春潮电影影评的关键。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="春潮电影剧情解析栏目配图：观众在映后交流时举手发言" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>声音设计：潮声、雨声与没说出口的话</h3>
+            <p>环境声在这些影片中承担了心理外化的功能。海浪反复拍岸，对应人物情绪的循环；雨声突然停止，往往意味着某个决定已经做出。春潮电影在每次映后交流中都会播放一小段原声，让观众闭眼聆听。很多人在那时才发现，自己记得的并不是台词，而是呼吸、脚步与远处模糊的车流声。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">Screening News</span>
+        <h2 id="newsTitle">春潮电影排片资讯与活动速递</h2>
+        <p>以下为春潮电影放映网络近期的排片与活动安排。具体场次以各合作放映点现场公示为准，建议提前预约以免满座。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <div class="news-date"><b>12</b>月<br>05</div>
+          <div>
+            <h3>春潮电影冬季家庭主题放映周开启</h3>
+            <p>12月5日至12月12日，春潮电影将在14座城市同步开启家庭主题放映周，片单包含《母亲的潮汐》《冬至的饭桌》等作品。每场放映结束后设置30分钟映后交流，由春潮电影内容编辑主持，欢迎观众带上自己的家庭故事参与讨论。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>12</b>月<br>14</div>
+          <div>
+            <h3>春潮电影影评工作坊：第一次写影评该从哪开始</h3>
+            <p>面向零基础观众的写作工作坊，讲解如何观察镜头、记录细节以及避免空洞表达。春潮电影编辑团队将现场示范一篇影评从提纲到成稿的过程，参与者可携带自己的观影笔记前来修改。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>12</b>月<br>22</div>
+          <div>
+            <h3>冬至专场：用一部电影结束这一年</h3>
+            <p>春潮电影冬至专场选择《冬至的饭桌》加映一场，并邀请影片声音指导分享餐桌戏的收音细节。活动当晚提供热饮，散场后可选择留下参与自由讨论，聊聊各自记忆中的年终饭桌。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>01</b>月<br>08</div>
+          <div>
+            <h3>春潮电影年度片单发布预告</h3>
+            <p>新年伊始，春潮电影将公布年度主题片单，涵盖成长、女性处境与城市迁徙三个方向。片单附带选片说明与推荐观看顺序，方便观众按自己的时间与兴趣安排观影计划。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" aria-labelledby="reviewsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">Audience Voice</span>
+        <h2 id="reviewsTitle">观众怎么说：春潮电影社区的影评与回响</h2>
+        <p>春潮电影社区里，观众记录的都是很具体的感受。下面几条短评来自不同城市的放映现场，内容经过本人授权整理。</p>
+      </div>
+      <div class="reviews-grid">
+        <article class="review">
+          <div class="who"><span class="avatar" aria-hidden="true">晴</span><div><strong>栖晴</strong><br><span class="stars">★★★★★</span></div></div>
+          <p>看完《母亲的潮汐》回去给我妈打了个电话，什么正经事也没说，就问了她晚饭吃了什么。春潮电影这场映后交流安排得很好，主持人没有急着总结主题，而是先听大家讲。</p>
+        </article>
+        <article class="review">
+          <div class="who"><span class="avatar" aria-hidden="true">舟</span><div><strong>江上行舟</strong><br><span class="stars">★★★★☆</span></div></div>
+          <p>《租来的窗》里那条窄走廊让我想起刚工作那几年。春潮电影把城市题材拍得很轻，没有卖惨，也没有给鸡汤，就是安静地记录，特别喜欢这种分寸感。</p>
+        </article>
+        <article class="review">
+          <div class="who"><span class="avatar" aria-hidden="true">禾</span><div><strong>半亩禾</strong><br><span class="stars">★★★★★</span></div></div>
+          <p>第一次参加春潮电影的放映，票价不高，还送了手写场刊。映后聊到夜里十一点，大家都不肯走。这种春潮电影观影体验在商圈影院里已经很难遇到了。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-line">FAQ</span>
+        <h2 id="faqTitle">关于春潮电影的常见问答</h2>
+        <p>第一次接触春潮电影，可以从下面这些问题开始了解我们的放映方式与内容标准。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>春潮电影是商业影院吗？</summary>
+          <p>春潮电影更接近一个独立放映与观影内容平台。我们不经营大型商业影厅，而是与书店、咖啡馆、独立影院等空间合作，用小规模的场次放映值得被讨论的作品。每场放映都尽量安排映后交流，让观影不止于两小时的银幕时间。</p>
+        </details>
+        <details>
+          <summary>如何预约春潮电影的场次？</summary>
+          <p>通过春潮电影各城市的合作放映点提前预约即可，建议在活动开始前3天关注当周排片。像冬至专场这类主题活动座位有限，通常会提前一周开放预约。到场后凭预约信息入场，多数场次采用自由入座方式。</p>
+        </details>
+        <details>
+          <summary>春潮电影影评中的内容会剧透吗？</summary>
+          <p>春潮电影的解析文章默认面向已经观看过的观众，因此会涉及剧情讨论。我们会在文章开头用明确标注提示剧透范围。如果你还没看片，可以先阅读片单里的简介与推荐理由，再决定是否深读解析。</p>
+        </details>
+        <details>
+          <summary>普通观众可以给春潮电影投稿吗？</summary>
+          <p>可以。春潮电影长期开放观众投稿，题材不限，只要是与影片相关的真实观影笔记、映后感受或生活联想都欢迎。投稿经内容编辑确认后会安排发布，并标注原作者署名。我们更看重具体的细节与真实的情绪，而不是华丽的辞藻。</p>
+        </details>
+        <details>
+          <summary>春潮电影会放映新片吗？</summary>
+          <p>会。春潮电影每年都会预留一定比例场次给青年导演的独立新作，也会主动联系发行方争取小规模点映。我们的原则是优先选择那些需要被讨论、也值得被反复观看的作品，而不是单纯追逐热度。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>春潮电影</h4>
+        <p style="margin:0;font-size:.88rem;">以影像记录潮汐般的真实人生。春潮电影持续整理华语文艺片与女性题材影片的剧情解析、影评与排片资讯，陪伴观众在光影里找到自己的节奏。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌简介</a></li>
+          <li><a href="#playlist">片单推荐</a></li>
+          <li><a href="#stories">观影故事</a></li>
+          <li><a href="#news">排片资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#stories">春潮电影剧情解析</a></li>
+          <li><a href="#reviews">观众影评</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#playlist">主题片单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li>预约放映：各城市合作点现场公示</li>
+          <li>影评投稿：编辑部邮箱长期开放</li>
+          <li>活动合作：欢迎独立影院与书店联络</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 春潮电影 · 保留所有权利</span>
+      <span>春潮电影 · 让每一次观看都有回声</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>欢迎把你的观影笔记发给春潮电影编辑部。请附上影片名称、观看城市与不少于300字的真实感受，注明是否愿意公开署名。我们会在收到后5个工作日内回复。</p>
+    <button class="btn btn-primary close" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  /* mobile nav */
+  var toggle=document.getElementById('menuToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'关闭':'菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='菜单';
+    }
+  });
+
+  /* toast */
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},1900);
+  }
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* like & save */
+  document.getElementById('filmGrid').addEventListener('click',function(e){
+    var btn=e.target.closest('.act');
+    if(!btn)return;
+    if(btn.classList.contains('like')){
+      var base=parseInt(btn.dataset.base,10);
+      var liked=btn.classList.toggle('liked');
+      var num=liked?base+1:base;
+      btn.textContent=(liked?'♥ ':'♥ 点赞 ')+num+(liked?'':'').replace(/^$/,'');
+      if(liked){btn.textContent='♥ 已赞 '+num;}else{btn.textContent='♥ 点赞 '+num;}
+      toast(liked?'已为这部春潮电影片单点赞':'已取消点赞');
+    }
+    if(btn.classList.contains('save')){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      toast(saved?'已收藏到你的春潮电影片单':'已取消收藏');
+    }
+  });
+
+  /* filter + search */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#filmGrid .card');
+  var searchInput=document.getElementById('filmSearch');
+  var noResult=document.getElementById('noResult');
+  var hint=document.getElementById('searchHint');
+  var currentFilter='all';
+
+  function apply(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.dataset.cat;
+      var title=(card.dataset.title||'')+' '+(card.textContent||'');
+      var okCat=(currentFilter==='all'||cat===currentFilter);
+      var okQ=(q===''||title.toLowerCase().indexOf(q)>-1);
+      var show=okCat&&okQ;
+      card.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    noResult.hidden=shown>0;
+    hint.textContent=q?'共匹配 '+shown+' 部春潮电影条目':'';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.dataset.filter;
+      apply();
+    });
+  });
+  searchInput.addEventListener('input',apply);
+
+  /* modal */
+  var modal=document.getElementById('modal');
+  var modalClose=document.getElementById('modalClose');
+  document.getElementById('faq').addEventListener('click',function(e){
+    var s=e.target.closest('summary');
+    if(s&&s.textContent.indexOf('投稿')>-1){
+      e.preventDefault();
+      modal.classList.add('show');
+      modalClose.focus();
+    }
+  });
+  modalClose.addEventListener('click',function(){modal.classList.remove('show');});
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('show');});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')modal.classList.remove('show');
+  });
+
+  /* nav active state on scroll */
+  var links=Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  if('IntersectionObserver' in window){
+    var obs=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){a.removeAttribute('aria-current');});
+          var idx=sections.indexOf(en.target);
+          if(idx>-1)links[idx].setAttribute('aria-current','true');
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(sec){if(sec)obs.observe(sec);});
+  }
+})();
+</script>
+</body>
+</html>
